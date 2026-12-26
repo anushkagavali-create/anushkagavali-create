@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Anushka
 
-<!--
-**anushkagavali-create/anushkagavali-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cloud Security Engineer
 
-Here are some ideas to get you started:
+## Skills
+Linux | Networking | Python | Bash | Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Linux Lab](https://github.com/anushkagavali-create/Linux-user-file-management-lab): users and permissions
+- [Networking Lab](https://github.com/anushkagavali-create/Networking-lab): IP, DNS, subnetting
+- [Python & Bash](https://github.com/anushkagavali-create/python-bash-projects): automation scripts
+- [Expense Tracker](https://github.com/anushkagavali-create/Expense-tracker-python): daily expenses
+- [Budget Dashboard](https://github.com/anushkagavali-create/budget-dashboard-excel): Excel charts
+- [Student Records](https://github.com/anushkagavali-create/student-record-system-c): C console app
